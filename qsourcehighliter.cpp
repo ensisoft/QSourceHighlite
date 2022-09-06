@@ -63,7 +63,7 @@ void QSourceHighliter::initFormats() {
     _formats[Token::CodeString] = format;
     format = QTextCharFormat();
 
-    format.setForeground(QColor("#658039"));
+    format.setForeground(QColor("#7ebe16"));
     _formats[Token::CodeComment] = format;
     format = QTextCharFormat();
 
